@@ -1,0 +1,1352 @@
+{
+  "title": "北海道・札幌",
+  "overview": {
+    "center": [
+      141.302,
+      43.034
+    ],
+    "span": 36700,
+    "depth": 34700
+  },
+  "areas": [
+    {
+      "id": "chuo",
+      "names": {
+        "zh-Hant": "中央區",
+        "ja": "中央区",
+        "en": "Chūō Ward"
+      },
+      "marker": [
+        141.329,
+        43.054
+      ],
+      "mode": "aerial",
+      "stops": [
+        "odori",
+        "clock",
+        "jingu"
+      ],
+      "view": {
+        "center": [
+          141.3305,
+          43.05846
+        ],
+        "span": 5062,
+        "depth": 1709
+      },
+      "segments": [
+        [
+          [
+            141.3521,
+            43.06099
+          ],
+          [
+            141.35355,
+            43.06256
+          ]
+        ],
+        [
+          [
+            141.35355,
+            43.06256
+          ],
+          [
+            141.30745,
+            43.05436
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "kita",
+      "names": {
+        "zh-Hant": "北區",
+        "ja": "北区",
+        "en": "Kita Ward"
+      },
+      "marker": [
+        141.342,
+        43.12
+      ],
+      "mode": "aerial",
+      "stops": [
+        "hokudai",
+        "yurigahara"
+      ],
+      "view": {
+        "center": [
+          141.353175,
+          43.10368
+        ],
+        "span": 2258,
+        "depth": 8258
+      },
+      "segments": [
+        [
+          [
+            141.34405,
+            43.07621
+          ],
+          [
+            141.3623,
+            43.13115
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "higashi",
+      "names": {
+        "zh-Hant": "東區",
+        "ja": "東区",
+        "en": "Higashi Ward"
+      },
+      "marker": [
+        141.399,
+        43.104
+      ],
+      "mode": "aerial",
+      "stops": [
+        "beer",
+        "moere"
+      ],
+      "view": {
+        "center": [
+          141.39819,
+          43.09681
+        ],
+        "span": 6474,
+        "depth": 7692
+      },
+      "segments": [
+        [
+          [
+            141.36813,
+            43.07136
+          ],
+          [
+            141.42825,
+            43.12226
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shiroishi",
+      "names": {
+        "zh-Hant": "白石區",
+        "ja": "白石区",
+        "en": "Shiroishi Ward"
+      },
+      "marker": [
+        141.411,
+        43.062
+      ],
+      "mode": "aerial",
+      "stops": [
+        "shiroishi",
+        "kawashimo"
+      ],
+      "view": {
+        "center": [
+          141.417099,
+          43.054738
+        ],
+        "span": 5331,
+        "depth": 3325
+      },
+      "segments": [
+        [
+          [
+            141.392715,
+            43.044873
+          ],
+          [
+            141.441482,
+            43.064603
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "atsubetsu",
+      "names": {
+        "zh-Hant": "厚別區",
+        "ja": "厚別区",
+        "en": "Atsubetsu Ward"
+      },
+      "marker": [
+        141.488,
+        43.041
+      ],
+      "mode": "aerial",
+      "stops": [
+        "science",
+        "village"
+      ],
+      "view": {
+        "center": [
+          141.48388,
+          43.042795
+        ],
+        "span": 2897,
+        "depth": 2058
+      },
+      "segments": [
+        [
+          [
+            141.47158,
+            43.03745
+          ],
+          [
+            141.49618,
+            43.04814
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "toyohira",
+      "names": {
+        "zh-Hant": "豐平區",
+        "ja": "豊平区",
+        "en": "Toyohira Ward"
+      },
+      "marker": [
+        141.39,
+        43.012
+      ],
+      "mode": "aerial",
+      "stops": [
+        "dome",
+        "hitsuji"
+      ],
+      "view": {
+        "center": [
+          141.400685,
+          43.007585
+        ],
+        "span": 2107,
+        "depth": 2672
+      },
+      "segments": [
+        [
+          [
+            141.40906,
+            43.01512
+          ],
+          [
+            141.39231,
+            43.00005
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "kiyota",
+      "names": {
+        "zh-Hant": "清田區",
+        "ja": "清田区",
+        "en": "Kiyota Ward"
+      },
+      "marker": [
+        141.44,
+        42.96
+      ],
+      "mode": "aerial",
+      "stops": [
+        "hiraoka",
+        "fureai"
+      ],
+      "view": {
+        "center": [
+          141.4385,
+          42.96888
+        ],
+        "span": 3028,
+        "depth": 10130
+      },
+      "segments": [
+        [
+          [
+            141.45145,
+            43.00303
+          ],
+          [
+            141.42555,
+            42.93473
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "minami",
+      "names": {
+        "zh-Hant": "南區",
+        "ja": "南区",
+        "en": "Minami Ward"
+      },
+      "marker": [
+        141.177,
+        42.938
+      ],
+      "mode": "aerial",
+      "stops": [
+        "jozankei",
+        "takino"
+      ],
+      "view": {
+        "center": [
+          141.27395,
+          42.9383
+        ],
+        "span": 22924,
+        "depth": 8042
+      },
+      "segments": [
+        [
+          [
+            141.1622,
+            42.965
+          ],
+          [
+            141.3857,
+            42.9116
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "nishi",
+      "names": {
+        "zh-Hant": "西區",
+        "ja": "西区",
+        "en": "Nishi Ward"
+      },
+      "marker": [
+        141.299,
+        43.082
+      ],
+      "mode": "aerial",
+      "stops": [
+        "shiroi",
+        "kotoni"
+      ],
+      "view": {
+        "center": [
+          141.286927,
+          43.082459
+        ],
+        "span": 3445,
+        "depth": 2292
+      },
+      "segments": [
+        [
+          [
+            141.27191,
+            43.08864
+          ],
+          [
+            141.301944,
+            43.076278
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "teine",
+      "names": {
+        "zh-Hant": "手稻區",
+        "ja": "手稲区",
+        "en": "Teine Ward"
+      },
+      "marker": [
+        141.226,
+        43.11
+      ],
+      "mode": "aerial",
+      "stops": [
+        "teinemaeda",
+        "teine"
+      ],
+      "view": {
+        "center": [
+          141.23268,
+          43.108325
+        ],
+        "span": 7203,
+        "depth": 9254
+      },
+      "segments": [
+        [
+          [
+            141.26636,
+            43.13935
+          ],
+          [
+            141.199,
+            43.0773
+          ]
+        ]
+      ]
+    }
+  ],
+  "photoCredits": {
+    "odori": {
+      "title": "Sapporo TV Tower and Odori Park 01.jpg",
+      "file": "odori.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_TV_Tower_and_Odori_Park_01.jpg",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": {
+        "zh-Hant": "大通公園綠帶與札幌電視塔",
+        "ja": "大通公園の緑地とさっぽろテレビ塔",
+        "en": "The green boulevard of Odori Park and Sapporo TV Tower"
+      }
+    },
+    "odori-night": {
+      "title": "Sapporo TV Tower and Odori park.JPG",
+      "file": "odori-night.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_TV_Tower_and_Odori_park.JPG",
+      "author": "Qiuqizhenghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "夜間從大通公園看點燈的札幌電視塔",
+        "ja": "夜の大通公園から見るライトアップされたさっぽろテレビ塔",
+        "en": "Illuminated Sapporo TV Tower viewed from Odori Park at night"
+      },
+      "time": "night"
+    },
+    "clock": {
+      "title": "Sapporo-Clock-Tower-2018.jpg",
+      "file": "clock.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo-Clock-Tower-2018.jpg",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "札幌市鐘樓的白色木造立面、紅屋頂與時鐘",
+        "ja": "札幌市時計台の白い木造の外壁、赤い屋根、時計",
+        "en": "White wooden facade, red roof and clock of the Sapporo Clock Tower"
+      }
+    },
+    "jingu": {
+      "title": "(JPN-Hokkaido) Hokkaido Shrine 2026-06-06.jpg",
+      "file": "jingu.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(JPN-Hokkaido)_Hokkaido_Shrine_2026-06-06.jpg",
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": {
+        "zh-Hant": "北海道神宮的木造社殿與石鋪參道",
+        "ja": "北海道神宮の木造の社殿と石畳の参道",
+        "en": "Wooden shrine hall and paved approach at Hokkaido Jingu"
+      }
+    },
+    "hokudai": {
+      "title": "Ginkgo tree-lined avenue in Hokkaido University 01.jpg",
+      "file": "hokudai.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ginkgo_tree-lined_avenue_in_Hokkaido_University_01.jpg",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": {
+        "zh-Hant": "北海道大學札幌校區的銀杏林蔭道",
+        "ja": "北海道大学札幌キャンパスのイチョウ並木",
+        "en": "Ginkgo-lined avenue on Hokkaido University’s Sapporo campus"
+      }
+    },
+    "yurigahara": {
+      "title": "春爛漫の百合が原公園(Yurigahara Park in spring) 10 May, 2015 - panoramio.jpg",
+      "file": "yurigahara.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%88%9B%E6%BC%AB%E3%81%AE%E7%99%BE%E5%90%88%E3%81%8C%E5%8E%9F%E5%85%AC%E5%9C%92(Yurigahara_Park_in_spring)_10_May,_2015_-_panoramio.jpg",
+      "author": "Hiroaki Kaneko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "百合原公園園景",
+        "ja": "百合が原公園の園景",
+        "en": "A view of Yurigahara Park"
+      }
+    },
+    "beer": {
+      "title": "Sapporo Beer Museum.jpg",
+      "file": "beer.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Beer_Museum.jpg",
+      "author": "MIKI Yoshihito / derivative work: MrPanyGoff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": {
+        "zh-Hant": "札幌啤酒博物館的紅磚外觀",
+        "ja": "サッポロビール博物館の赤れんがの外観",
+        "en": "Red-brick exterior of the Sapporo Beer Museum"
+      }
+    },
+    "moere": {
+      "title": "Glass pyramid in Moerenuma Park 202607a.jpg",
+      "file": "moere.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Glass_pyramid_in_Moerenuma_Park_202607a.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "莫埃來沼公園的玻璃金字塔 HIDAMARI",
+        "ja": "モエレ沼公園のガラスのピラミッド「HIDAMARI」",
+        "en": "Hidamari, the glass pyramid in Moerenuma Park"
+      }
+    },
+    "shiroishi": {
+      "file": "shiroishi.webp",
+      "title": "北海道道1148号札幌恵庭自転車道線 （白石こころーど） - panoramio (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%81%93%E9%81%931148%E5%8F%B7%E6%9C%AD%E5%B9%8C%E6%81%B5%E5%BA%AD%E8%87%AA%E8%BB%A2%E8%BB%8A%E9%81%93%E7%B7%9A_%EF%BC%88%E7%99%BD%E7%9F%B3%E3%81%93%E3%81%93%E3%82%8D%E3%83%BC%E3%81%A9%EF%BC%89_-_panoramio_(1).jpg",
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "白石心之道自行車道",
+        "ja": "白石こころーどの自転車道",
+        "en": "Shiroishi Kokoroad cycling path"
+      }
+    },
+    "kawashimo": {
+      "file": "kawashimo.webp",
+      "title": "川下公園 （Kawashimo Park） - panoramio (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E4%B8%8B%E5%85%AC%E5%9C%92_%EF%BC%88Kawashimo_Park%EF%BC%89_-_panoramio_(1).jpg",
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "白石區川下公園",
+        "ja": "白石区の川下公園",
+        "en": "Kawashimo Park in Shiroishi Ward"
+      }
+    },
+    "science": {
+      "file": "science.webp",
+      "title": "Sapporo Science Center.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Science_Center.jpg",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "alt": {
+        "zh-Hant": "札幌市青少年科學館外觀",
+        "ja": "札幌市青少年科学館の外観",
+        "en": "Exterior of the Sapporo Science Center"
+      }
+    },
+    "village": {
+      "file": "village.webp",
+      "title": "220722 Historical Village of Hokkaido Sapporo Hokkaido Japan03s5.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:220722_Historical_Village_of_Hokkaido_Sapporo_Hokkaido_Japan03s5.jpg",
+      "author": "663highland",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "北海道開拓村入口的舊札幌車站復原建築",
+        "ja": "北海道開拓の村入口の旧札幌停車場",
+        "en": "The reconstructed old Sapporo Station at the Historical Village of Hokkaido"
+      }
+    },
+    "dome": {
+      "file": "dome.webp",
+      "title": "Sapporo Dome (Daiwa House Premist Dome).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Dome_(Daiwa_House_Premist_Dome).jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "札幌巨蛋外觀",
+        "ja": "札幌ドームの外観",
+        "en": "Exterior of Sapporo Dome"
+      }
+    },
+    "hitsuji": {
+      "file": "hitsuji.webp",
+      "title": "札幌市街とヒツジ 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E5%B8%82%E8%A1%97%E3%81%A8%E3%83%92%E3%83%84%E3%82%B8_01.jpg",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "羊丘展望台的羊群與札幌街景",
+        "ja": "羊ヶ丘展望台の羊と札幌の街並み",
+        "en": "Sheep and Sapporo from Hitsujigaoka Observation Hill"
+      }
+    },
+    "hiraoka": {
+      "file": "hiraoka.webp",
+      "title": "平岡公園（Hiraoka Park） - panoramio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E5%B2%A1%E5%85%AC%E5%9C%92%EF%BC%88Hiraoka_Park%EF%BC%89_-_panoramio.jpg",
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "清田區平岡公園",
+        "ja": "清田区の平岡公園",
+        "en": "Hiraoka Park in Kiyota Ward"
+      }
+    },
+    "fureai": {
+      "file": "fureai.webp",
+      "title": "Sapporo Fureai-no-Mori.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Fureai-no-Mori.JPG",
+      "author": "禁樹なずな",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "札幌交流之森",
+        "ja": "札幌ふれあいの森",
+        "en": "Sapporo Fureai no Mori"
+      }
+    },
+    "jozankei": {
+      "file": "jozankei.webp",
+      "title": "定山渓二見吊橋 (Jozankei Futami suspension bridge) - panoramio.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E5%B1%B1%E6%B8%93%E4%BA%8C%E8%A6%8B%E5%90%8A%E6%A9%8B_(Jozankei_Futami_suspension_bridge)_-_panoramio.jpg",
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "定山溪二見吊橋",
+        "ja": "定山渓の二見吊橋",
+        "en": "Futami Suspension Bridge in Jozankei"
+      }
+    },
+    "jozankei-alt-1": {
+      "file": "jozankei-alt-1.webp",
+      "title": "定山渓散策路 (Jozankei walkway) - panoramio (4).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E5%B1%B1%E6%B8%93%E6%95%A3%E7%AD%96%E8%B7%AF_(Jozankei_walkway)_-_panoramio_(4).jpg",
+      "author": "t-konno",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "定山溪溪谷步道",
+        "ja": "定山渓の散策路",
+        "en": "Jozankei riverside walking trail"
+      }
+    },
+    "takino": {
+      "file": "takino.webp",
+      "title": "Takino Suzuran Hillside Park - Sep 17, 2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Takino_Suzuran_Hillside_Park_-_Sep_17,_2023.jpg",
+      "author": "MIKI Yoshihito",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": {
+        "zh-Hant": "瀧野鈴蘭丘陵公園",
+        "ja": "国営滝野すずらん丘陵公園",
+        "en": "Takino Suzuran Hillside National Government Park"
+      }
+    },
+    "shiroi": {
+      "title": "Shiroi Koibito Park 20260703a.jpg",
+      "file": "shiroi.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiroi_Koibito_Park_20260703a.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "白色戀人公園的庭園花圃與歐風建築",
+        "ja": "白い恋人パークの花壇と洋風の建物",
+        "en": "Flower beds and European-style buildings at Shiroi Koibito Park"
+      }
+    },
+    "miyagaoka": {
+      "file": "miyagaoka.webp",
+      "title": "琴似屯田兵村兵屋跡.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%90%B4%E4%BC%BC%E5%B1%AF%E7%94%B0%E5%85%B5%E6%9D%91%E5%85%B5%E5%B1%8B%E8%B7%A1.JPG",
+      "author": "K. Takeda",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt": {
+        "zh-Hant": "琴似屯田兵村兵屋遺址",
+        "ja": "琴似屯田兵村兵屋跡",
+        "en": "Kotoni Tondenhei Village Site and Barracks"
+      }
+    },
+    "teinemaeda": {
+      "title": "Maeda Forest Park, Sapporo - Oct 3, 2020 (1).jpg",
+      "file": "teinemaeda.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maeda_Forest_Park,_Sapporo_-_Oct_3,_2020_(1).jpg",
+      "author": "MIKI Yoshihito",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": {
+        "zh-Hant": "前田森林公園的景觀",
+        "ja": "前田森林公園の風景",
+        "en": "View of Maeda Forest Park"
+      }
+    },
+    "teine": {
+      "title": "Sapporo Teine Ski Resort. (31250544382).jpg",
+      "file": "teine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sapporo_Teine_Ski_Resort._(31250544382).jpg",
+      "author": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": {
+        "zh-Hant": "札幌手稻滑雪場的雪坡、冬季樹林與遠方市景",
+        "ja": "サッポロテイネのゲレンデ、冬の森と遠くの街並み",
+        "en": "Snowy slopes, winter woods and a distant city view at Sapporo Teine"
+      }
+    }
+  },
+  "stops": [
+    {
+      "id": "odori",
+      "area": "chuo",
+      "coordinates": [
+        141.3521,
+        43.06099
+      ],
+      "source": "https://www.sapporo.travel/en/spot/facility/odori_park/",
+      "zh-Hant": {
+        "name": "大通公園",
+        "type": "城市公園",
+        "subtitle": "沿市中心展開的綠色長廊",
+        "story": "大通公園由東向西穿過札幌市中心，東端的電視塔是辨認方向的地標。夏天的噴泉與花壇、冬天札幌雪祭的雪雕，讓同一條長廊在不同季節呈現不同面貌。"
+      },
+      "ja": {
+        "name": "大通公園",
+        "type": "都市公園",
+        "subtitle": "都心を東西に貫く緑の帯",
+        "story": "大通公園は札幌の中心を東西に延び、東端のテレビ塔が目印です。夏の噴水や花壇、冬のさっぽろ雪まつりの雪像など、同じ通りで季節ごとに異なる風景に出会えます。"
+      },
+      "en": {
+        "name": "Odori Park",
+        "type": "City park",
+        "subtitle": "A green corridor through downtown",
+        "story": "Odori Park crosses central Sapporo from east to west, with the TV Tower marking its eastern end. Fountains and flowerbeds define the summer view, while snow sculptures transform the same corridor during the Sapporo Snow Festival."
+      },
+      "thumbnail": "odori-thumb.webp",
+      "photos": [
+        "odori",
+        "odori-night"
+      ],
+      "nightPhoto": "odori-night"
+    },
+    {
+      "id": "clock",
+      "area": "chuo",
+      "coordinates": [
+        141.35355,
+        43.06256
+      ],
+      "source": "https://www.sapporo.travel/en/spot/facility/clock_tower/",
+      "zh-Hant": {
+        "name": "札幌市鐘樓",
+        "type": "歷史建築",
+        "subtitle": "從農學校演武場到城市地標",
+        "story": "紅屋頂與白色木牆的建築落成於 1878 年，原是札幌農學校的演武場。鐘塔後來加建，如今仍會整點報時。走過市中心的辦公街廓，就能看見這座保留下來的木造建築。"
+      },
+      "ja": {
+        "name": "札幌市時計台",
+        "type": "歴史建築",
+        "subtitle": "農学校の演武場から街の目印へ",
+        "story": "赤い屋根と白い木壁の建物は、1878年に札幌農学校の演武場として完成しました。後から付けられた時計は今も正時を告げます。オフィス街の中で、明治期の木造建築の姿を残しています。"
+      },
+      "en": {
+        "name": "Sapporo Clock Tower",
+        "type": "Historic building",
+        "subtitle": "An agricultural college hall turned landmark",
+        "story": "Completed in 1878, the white timber building and red roof once housed the drill hall of Sapporo Agricultural College. The clock was added later and still strikes on the hour. The building is now surrounded by downtown office blocks."
+      },
+      "thumbnail": "clock-thumb.webp",
+      "photos": [
+        "clock"
+      ]
+    },
+    {
+      "id": "jingu",
+      "area": "chuo",
+      "coordinates": [
+        141.30745,
+        43.05436
+      ],
+      "source": "https://www.hokkaidojingu.or.jp/",
+      "zh-Hant": {
+        "name": "北海道神宮",
+        "type": "神社",
+        "subtitle": "從圓山林間走向社殿",
+        "story": "北海道神宮座落於圓山的林木之間。穿過鳥居後，碎石參道把街區和社殿連接起來。神宮的歷史與明治初期札幌的建設相連，今天仍是初詣與季節祭典的場所。"
+      },
+      "ja": {
+        "name": "北海道神宮",
+        "type": "神社",
+        "subtitle": "円山の森から社殿へ",
+        "story": "北海道神宮は円山の木々に囲まれています。鳥居をくぐると砂利の参道が街と社殿を結びます。明治初期の札幌のまちづくりとゆかりがあり、今も初詣や季節の祭りで親しまれています。"
+      },
+      "en": {
+        "name": "Hokkaido Jingu Shrine",
+        "type": "Shinto shrine",
+        "subtitle": "A wooded approach at Maruyama",
+        "story": "Hokkaido Jingu sits among the trees of Maruyama. Beyond the torii gate, a gravel approach connects the city to the shrine. Its history goes back to the early Meiji development of Sapporo, and the site still hosts seasonal observances and New Year visits."
+      },
+      "thumbnail": "jingu-thumb.webp",
+      "photos": [
+        "jingu"
+      ]
+    },
+    {
+      "id": "hokudai",
+      "area": "kita",
+      "coordinates": [
+        141.34405,
+        43.07621
+      ],
+      "source": "https://www.global.hokudai.ac.jp/",
+      "zh-Hant": {
+        "name": "北海道大學札幌校園",
+        "type": "大學校園",
+        "subtitle": "銀杏大道與近代校園",
+        "story": "北海道大學的前身是札幌農學校。從北區街道走進校園，草坪和林蔭道逐漸展開。秋天，北十三條門附近成排的銀杏會轉為金黃。"
+      },
+      "ja": {
+        "name": "北海道大学 札幌キャンパス",
+        "type": "大学キャンパス",
+        "subtitle": "イチョウ並木と近代の学び舎",
+        "story": "北海道大学の前身は札幌農学校です。北区の街路からキャンパスへ入ると、芝生や並木道が広がります。秋には北十三条門近くのイチョウ並木が黄金色に染まります。"
+      },
+      "en": {
+        "name": "Hokkaido University Campus",
+        "type": "University campus",
+        "subtitle": "Ginkgo trees on a historic campus",
+        "story": "Hokkaido University grew from Sapporo Agricultural College. In the Kita Ward campus, city streets give way to lawns and tree-lined paths. In autumn, the ginkgo trees by the North 13 Gate turn gold."
+      },
+      "thumbnail": "hokudai-thumb.webp",
+      "photos": [
+        "hokudai"
+      ]
+    },
+    {
+      "id": "yurigahara",
+      "area": "kita",
+      "coordinates": [
+        141.3623,
+        43.13115
+      ],
+      "source": "https://www.sapporo.travel/spot/facility/yurigahara_park/",
+      "zh-Hant": {
+        "name": "百合原公園",
+        "type": "花卉公園",
+        "subtitle": "百合花園與園內小火車",
+        "story": "園區以百合為主題，也有由姊妹城市參與設計的庭園。不同花期讓草地與花圃輪流成為主角，園內小火車則沿花園周邊行駛。"
+      },
+      "ja": {
+        "name": "百合が原公園",
+        "type": "花の公園",
+        "subtitle": "ユリの庭園と園内を走る列車",
+        "story": "ユリをテーマにした花壇のほか、札幌の姉妹都市が設計に関わった庭園があります。季節によって花壇の彩りが変わり、園内のリリートレインは庭園の周囲を巡ります。"
+      },
+      "en": {
+        "name": "Yurigahara Park",
+        "type": "Flower park",
+        "subtitle": "Lily gardens and a park train",
+        "story": "The park has beds devoted to lilies and gardens designed with input from Sapporo’s sister cities. The seasonal displays change throughout the year, and the Lily Train loops around the gardens."
+      },
+      "thumbnail": "yurigahara-thumb.webp",
+      "photos": [
+        "yurigahara"
+      ]
+    },
+    {
+      "id": "beer",
+      "area": "higashi",
+      "coordinates": [
+        141.36813,
+        43.07136
+      ],
+      "source": "https://www.sapporobeer.jp/brewery/s_museum/",
+      "zh-Hant": {
+        "name": "札幌啤酒博物館",
+        "type": "產業歷史",
+        "subtitle": "紅磚廠房裡的釀造史",
+        "story": "東區的紅磚博物館以釀造史為主題，展出製程與品牌的變遷。建築本身也留下札幌近代工業的痕跡，從磚牆、屋頂和煙囪可以辨認出昔日的工廠尺度。"
+      },
+      "ja": {
+        "name": "サッポロビール博物館",
+        "type": "産業史",
+        "subtitle": "赤れんがの建物でたどる醸造史",
+        "story": "東区の赤れんがの博物館では、ビールの製法やブランドの変遷を紹介しています。レンガの壁、屋根、煙突にも、札幌の近代産業を支えた工場の面影が残ります。"
+      },
+      "en": {
+        "name": "Sapporo Beer Museum",
+        "type": "Industrial history",
+        "subtitle": "Brewing history in a red-brick building",
+        "story": "This Higashi Ward museum traces how brewing methods and the Sapporo brand developed. The brick walls, roofs and chimney also preserve the scale and character of the city’s industrial past."
+      },
+      "thumbnail": "beer-thumb.webp",
+      "photos": [
+        "beer"
+      ]
+    },
+    {
+      "id": "moere",
+      "area": "higashi",
+      "coordinates": [
+        141.42825,
+        43.12226
+      ],
+      "source": "https://moerenumapark.jp/",
+      "zh-Hant": {
+        "name": "莫埃來沼公園",
+        "type": "地景藝術",
+        "subtitle": "把整座公園當成雕塑",
+        "story": "雕塑家野口勇為原垃圾掩埋場設計了公園，把山丘、水池和幾何建築組成一件地景作品。由玻璃金字塔走向開放草坡，可以看見地形如何引導視線。"
+      },
+      "ja": {
+        "name": "モエレ沼公園",
+        "type": "ランドスケープ",
+        "subtitle": "公園全体を一つの彫刻に",
+        "story": "彫刻家イサム・ノグチは、ごみ埋立地だった場所に丘、水辺、幾何学的な建物を組み合わせた公園を構想しました。ガラスのピラミッドから芝生の丘へ進むと、地形が視線を導く様子がわかります。"
+      },
+      "en": {
+        "name": "Moerenuma Park",
+        "type": "Landscape art",
+        "subtitle": "A whole park designed as sculpture",
+        "story": "Sculptor Isamu Noguchi designed a park of hills, water and geometric buildings on a former landfill. Walking from the Glass Pyramid toward the open lawns reveals how the landforms direct the view."
+      },
+      "thumbnail": "moere-thumb.webp",
+      "photos": [
+        "moere"
+      ]
+    },
+    {
+      "id": "shiroishi",
+      "area": "shiroishi",
+      "coordinates": [
+        141.392715,
+        43.044873
+      ],
+      "source": "https://www.city.sapporo.jp/documents/21003/nakamen.pdf",
+      "zh-Hant": {
+        "name": "白石心之路",
+        "type": "綠道",
+        "subtitle": "舊鐵道變成日常散步路",
+        "story": "白石心之路利用舊千歲線部分路段，改為行人和自行車共用的綠道。路線穿過住宅區，沿途可留意鐵道路廊留下的筆直線形。"
+      },
+      "ja": {
+        "name": "白石こころーど",
+        "type": "緑道",
+        "subtitle": "旧鉄道を生かした散歩道",
+        "story": "白石こころーどは旧千歳線の一部を生かした歩行者・自転車専用道です。住宅地を抜ける道の直線的な線形に、かつて鉄道が通っていた名残が見られます。"
+      },
+      "en": {
+        "name": "Shiroishi Kokoro Road",
+        "type": "Greenway",
+        "subtitle": "An old railway turned neighborhood path",
+        "story": "Part of the former Chitose railway became this shared walking and cycling path. As it passes through residential neighborhoods, its straight stretches hint at the railway alignment."
+      },
+      "thumbnail": "shiroishi-thumb.webp",
+      "photos": [
+        "shiroishi"
+      ]
+    },
+    {
+      "id": "kawashimo",
+      "area": "shiroishi",
+      "coordinates": [
+        141.441482,
+        43.064603
+      ],
+      "source": "https://www.city.sapporo.jp/s014/1843.html",
+      "zh-Hant": {
+        "name": "川下公園",
+        "type": "花卉公園",
+        "subtitle": "白石區的紫丁香林",
+        "story": "川下公園的紫丁香林栽種了來自不同地區的品種。步道連接花木、草地與休憩設施，能從近處比較不同花色和花形。"
+      },
+      "ja": {
+        "name": "川下公園",
+        "type": "花の公園",
+        "subtitle": "白石区のライラックの森",
+        "story": "川下公園のライラックの森には、さまざまな地域から集めた品種が植えられています。花木と芝生、休憩施設を結ぶ園路で、色や花の形の違いを観察できます。"
+      },
+      "en": {
+        "name": "Kawashimo Park",
+        "type": "Flower park",
+        "subtitle": "Shiroishi’s lilac grove",
+        "story": "Kawashimo Park has a grove of lilac varieties collected from different regions. Paths connect the shrubs with lawns and facilities, inviting a closer look at the colors and shapes of the flowers."
+      },
+      "thumbnail": "kawashimo-thumb.webp",
+      "photos": [
+        "kawashimo"
+      ]
+    },
+    {
+      "id": "science",
+      "area": "atsubetsu",
+      "coordinates": [
+        141.47158,
+        43.03745
+      ],
+      "source": "https://www.ssc.slp.or.jp/",
+      "zh-Hant": {
+        "name": "札幌市青少年科學館",
+        "type": "科學館",
+        "subtitle": "新札幌的動手科學",
+        "story": "科學館位於新札幌站附近。互動展示與天象館把自然現象和天文帶進室內，能用操作、觀察和比較認識日常生活中的科學。"
+      },
+      "ja": {
+        "name": "札幌市青少年科学館",
+        "type": "科学館",
+        "subtitle": "新さっぽろで体験する科学",
+        "story": "新さっぽろ駅近くにある科学館です。体験型の展示やプラネタリウムで自然現象や天文に触れ、操作したり見比べたりしながら身近な科学を学べます。"
+      },
+      "en": {
+        "name": "Sapporo Science Center",
+        "type": "Science museum",
+        "subtitle": "Hands-on science at Shin-Sapporo",
+        "story": "Near Shin-Sapporo Station, the center uses interactive exhibits and a planetarium to explore natural phenomena and astronomy. Visitors can experiment and compare what they observe."
+      },
+      "thumbnail": "science-thumb.webp",
+      "photos": [
+        "science"
+      ]
+    },
+    {
+      "id": "village",
+      "area": "atsubetsu",
+      "coordinates": [
+        141.49618,
+        43.04814
+      ],
+      "source": "https://www.kaitaku.or.jp/",
+      "zh-Hant": {
+        "name": "北海道開拓之村",
+        "type": "戶外博物館",
+        "subtitle": "沿舊街景走進北海道近代生活",
+        "story": "戶外博物館保存並重現明治到昭和初期的北海道建築。街區、農村和漁村分區並置，一趟步行就能比較商家、農舍和沿海聚落的生活空間。"
+      },
+      "ja": {
+        "name": "北海道開拓の村",
+        "type": "野外博物館",
+        "subtitle": "昔の町並みから北海道の近代生活へ",
+        "story": "明治から昭和初期の北海道の建物を移築・復元した野外博物館です。市街地、農村、漁村のエリアを歩き比べると、仕事や暮らしによる空間の違いが分かります。"
+      },
+      "en": {
+        "name": "Historical Village of Hokkaido",
+        "type": "Open-air museum",
+        "subtitle": "Explore everyday life in early modern Hokkaido",
+        "story": "Relocated and reconstructed buildings show life in Hokkaido from the Meiji era to the early Shōwa period. The town, farm and fishing-village areas let visitors compare shops, homes and working spaces."
+      },
+      "thumbnail": "village-thumb.webp",
+      "photos": [
+        "village"
+      ]
+    },
+    {
+      "id": "dome",
+      "area": "toyohira",
+      "coordinates": [
+        141.40906,
+        43.01512
+      ],
+      "source": "https://www.sapporo-dome.co.jp/",
+      "zh-Hant": {
+        "name": "札幌巨蛋",
+        "type": "體育建築",
+        "subtitle": "豐平山丘上的銀色屋頂",
+        "story": "札幌巨蛋的弧形屋頂從周邊道路就能辨認。場館可舉辦多種活動，最具特色的設計之一是能將天然草皮足球場移入或移出場館。"
+      },
+      "ja": {
+        "name": "札幌ドーム",
+        "type": "スポーツ建築",
+        "subtitle": "豊平の丘に広がる銀色の屋根",
+        "story": "周辺の通りからも弧を描く屋根が見える多目的施設です。天然芝のサッカーステージを屋内外に移動できる仕組みが、建物の大きな特徴です。"
+      },
+      "en": {
+        "name": "Sapporo Dome",
+        "type": "Sports architecture",
+        "subtitle": "A silver roof on the Toyohira hillside",
+        "story": "The curved roof of this multipurpose venue is easy to spot from surrounding streets. One of its distinctive features is a natural-grass football pitch that can move between indoor and outdoor positions."
+      },
+      "thumbnail": "dome-thumb.webp",
+      "photos": [
+        "dome"
+      ]
+    },
+    {
+      "id": "hitsuji",
+      "area": "toyohira",
+      "coordinates": [
+        141.39231,
+        43.00005
+      ],
+      "source": "https://www.hitsujigaoka.jp/",
+      "zh-Hant": {
+        "name": "羊之丘展望台",
+        "type": "郊區展望",
+        "subtitle": "從草坡看向札幌市街",
+        "story": "羊之丘把牧草地、市街與遠方山線放在同一個視野。展望台前的克拉克博士像以伸手指向遠方的姿態聞名，也讓人想起北海道早期的農業教育。"
+      },
+      "ja": {
+        "name": "さっぽろ羊ヶ丘展望台",
+        "type": "郊外展望",
+        "subtitle": "牧草地の先に札幌の街",
+        "story": "羊ヶ丘では牧草地の向こうに札幌の市街と山並みを望めます。遠くを指すクラーク博士像は、北海道の初期の農業教育を思い起こさせます。"
+      },
+      "en": {
+        "name": "Hitsujigaoka Observation Hill",
+        "type": "Countryside viewpoint",
+        "subtitle": "A pasture overlooking the city",
+        "story": "Pastures, neighborhoods and distant ridges share the view from Hitsujigaoka. The statue of Dr. Clark pointing toward the distance recalls Hokkaido’s early agricultural education."
+      },
+      "thumbnail": "hitsuji-thumb.webp",
+      "photos": [
+        "hitsuji"
+      ]
+    },
+    {
+      "id": "hiraoka",
+      "area": "kiyota",
+      "coordinates": [
+        141.45145,
+        43.00303
+      ],
+      "source": "https://www.city.sapporo.jp/kiyota/s263/14692.html",
+      "zh-Hant": {
+        "name": "平岡公園",
+        "type": "花卉公園",
+        "subtitle": "清田區的春季梅林",
+        "story": "平岡公園西側有一大片梅林。開花時，白梅與紅梅沿緩坡交錯，園內的散步道也串連林間與濕地環境。"
+      },
+      "ja": {
+        "name": "平岡公園",
+        "type": "花の公園",
+        "subtitle": "清田で出会う春の梅林",
+        "story": "公園の西側に広い梅林があり、花の時期にはゆるい斜面に白梅と紅梅が重なります。散策路は林や湿地の風景にもつながっています。"
+      },
+      "en": {
+        "name": "Hiraoka Park",
+        "type": "Flower park",
+        "subtitle": "Spring plum blossoms in Kiyota",
+        "story": "A large plum grove occupies the park’s western side. White and pink blossoms cover the gentle slopes in season, while paths connect the grove with woodland and wetland areas."
+      },
+      "thumbnail": "hiraoka-thumb.webp",
+      "photos": [
+        "hiraoka"
+      ]
+    },
+    {
+      "id": "fureai",
+      "area": "kiyota",
+      "coordinates": [
+        141.42555,
+        42.93473
+      ],
+      "source": "https://www.city.sapporo.jp/ryokuka/midori/shizen/shirahatayama/hureainomori/index.html",
+      "zh-Hant": {
+        "name": "札幌交流之森",
+        "type": "自然步道",
+        "subtitle": "白旗山麓的天然闊葉林",
+        "story": "這一帶位於白旗山的林地，散步道深入天然闊葉林。山坡、林蔭和溪谷隨季節變化，與清田區北側住宅街的景色明顯不同。"
+      },
+      "ja": {
+        "name": "札幌ふれあいの森",
+        "type": "自然散策",
+        "subtitle": "白旗山麓の天然広葉樹林",
+        "story": "白旗山の森林にあり、散策路から天然広葉樹林に入れます。斜面、木陰、沢の風景は季節ごとに変わり、清田区北部の住宅街とは違った表情を見せます。"
+      },
+      "en": {
+        "name": "Sapporo Fureai no Mori",
+        "type": "Nature trails",
+        "subtitle": "Broadleaf woods below Shirahatayama",
+        "story": "Paths lead into natural broadleaf woodland on the slopes of Shirahatayama. The slopes, shaded canopy and streams change with the seasons and offer a quieter side of Kiyota."
+      },
+      "thumbnail": "fureai-thumb.webp",
+      "photos": [
+        "fureai"
+      ]
+    },
+    {
+      "id": "jozankei",
+      "area": "minami",
+      "coordinates": [
+        141.1622,
+        42.965
+      ],
+      "source": "https://jozankei.jp/",
+      "zh-Hant": {
+        "name": "定山溪溫泉",
+        "type": "河谷溫泉",
+        "subtitle": "豐平川峽谷裡的溫泉街",
+        "story": "定山溪沿豐平川谷地發展，旅館、橋梁與河岸步道隨山勢排列。由街上走到橋邊，可同時看見河水切出的峽谷和兩側山林。"
+      },
+      "ja": {
+        "name": "定山渓温泉",
+        "type": "渓谷の温泉",
+        "subtitle": "豊平川の谷に開けた温泉街",
+        "story": "定山渓は豊平川の谷に広がり、旅館や橋、散策路が山の地形に沿って並びます。温泉街から橋へ歩くと、川が刻んだ峡谷と両岸の森を一緒に眺められます。"
+      },
+      "en": {
+        "name": "Jozankei Onsen",
+        "type": "Riverside hot springs",
+        "subtitle": "A hot-spring town in the Toyohira gorge",
+        "story": "Jozankei developed along the Toyohira River, with inns, bridges and walking paths following the valley. From the bridges, you can see how the river has cut into the forested slopes."
+      },
+      "thumbnail": "jozankei-thumb.webp",
+      "photos": [
+        "jozankei",
+        "jozankei-alt-1"
+      ]
+    },
+    {
+      "id": "takino",
+      "area": "minami",
+      "coordinates": [
+        141.3857,
+        42.9116
+      ],
+      "source": "https://www.takinopark.com/",
+      "zh-Hant": {
+        "name": "國營瀧野鈴蘭丘陵公園",
+        "type": "丘陵公園",
+        "subtitle": "從花田走到瀑布水聲",
+        "story": "園區利用南區丘陵和溪流的地形，分設花田、草坡及瀑布步道。不同海拔和地形帶來不同景致，溪谷也是理解瀧野地名的線索。"
+      },
+      "ja": {
+        "name": "国営滝野すずらん丘陵公園",
+        "type": "丘陵公園",
+        "subtitle": "花の丘から滝の音が響く谷へ",
+        "story": "南区の丘陵と沢を生かし、花畑、芝生の斜面、滝への散策路が整備されています。起伏を移動するたびに景色が変わり、渓谷では滝野という地名を実感できます。"
+      },
+      "en": {
+        "name": "Takino Suzuran Hillside National Park",
+        "type": "Hillside park",
+        "subtitle": "From flower slopes to waterfall trails",
+        "story": "Takino uses the hills and streams of Minami Ward for flower gardens, grassy slopes and waterfall trails. The view changes with the terrain, from open hillsides to shaded ravines."
+      },
+      "thumbnail": "takino-thumb.webp",
+      "photos": [
+        "takino"
+      ]
+    },
+    {
+      "id": "shiroi",
+      "area": "nishi",
+      "coordinates": [
+        141.27191,
+        43.08864
+      ],
+      "source": "https://www.shiroikoibitopark.jp/",
+      "zh-Hant": {
+        "name": "白色戀人公園",
+        "type": "甜點園區",
+        "subtitle": "宮之澤的製菓工房與庭園",
+        "story": "西區宮之澤的製菓園區以北海道點心「白色戀人」為主題。庭園、磚造風格的立面和甜點工房構成一處可觀察札幌製菓文化的街區。"
+      },
+      "ja": {
+        "name": "白い恋人パーク",
+        "type": "菓子のテーマパーク",
+        "subtitle": "宮の沢のお菓子工房と庭園",
+        "story": "西区宮の沢にある「白い恋人」をテーマにした施設です。庭園、レンガ調の建物、お菓子の工房を通じて、札幌の製菓文化に触れられます。"
+      },
+      "en": {
+        "name": "Shiroi Koibito Park",
+        "type": "Confectionery park",
+        "subtitle": "A garden and chocolate workshop in Miyanosawa",
+        "story": "The park is themed around Hokkaido’s Shiroi Koibito biscuits. Its gardens, brick-style buildings and workshops offer a look at Sapporo’s confectionery culture."
+      },
+      "thumbnail": "shiroi-thumb.webp",
+      "photos": [
+        "shiroi"
+      ]
+    },
+    {
+      "id": "kotoni",
+      "area": "nishi",
+      "coordinates": [
+        141.301944,
+        43.076278
+      ],
+      "source": "https://jmapps.ne.jp/sapporo_bunka/det.html?data_id=5935",
+      "zh-Hant": {
+        "name": "琴似屯田兵村兵屋遺址",
+        "type": "歷史建築",
+        "subtitle": "一座留下來的屯田兵家屋",
+        "story": "琴似神社境內保留一棟琴似屯田兵村的木造兵屋。它屬於 1875 年開始移住的村落，室內尺度和門窗配置反映了屯田兵家庭當時的居住方式。"
+      },
+      "ja": {
+        "name": "琴似屯田兵村兵屋跡",
+        "type": "歴史建築",
+        "subtitle": "現地に残る屯田兵の住まい",
+        "story": "琴似神社の境内に、琴似屯田兵村の木造兵屋が残っています。1875年に入植が始まった村の一棟で、部屋の広さや建具の配置から家族の暮らしを想像できます。"
+      },
+      "en": {
+        "name": "Kotoni Tondenhei Village Barracks",
+        "type": "Historic building",
+        "subtitle": "A surviving soldier-settler home",
+        "story": "A timber home from the Kotoni Tondenhei village survives in the grounds of Kotoni Shrine. The settlement began in 1875, and the modest rooms show how settler families lived."
+      },
+      "thumbnail": "miyagaoka-thumb.webp",
+      "photos": [
+        "miyagaoka"
+      ]
+    },
+    {
+      "id": "teinemaeda",
+      "area": "teine",
+      "coordinates": [
+        141.26636,
+        43.13935
+      ],
+      "source": "https://www.sapporo.travel/spot/facility/maeda_forest_park/",
+      "zh-Hant": {
+        "name": "前田森林公園",
+        "type": "森林公園",
+        "subtitle": "筆直水道借景手稻山",
+        "story": "公園中央的長形水道朝向手稻山。水面、成排樹木與遠山在視線中一層層重疊，園內也保留大面積林地。"
+      },
+      "ja": {
+        "name": "前田森林公園",
+        "type": "森林公園",
+        "subtitle": "まっすぐなカナールの先に手稲山",
+        "story": "公園の中心を通るカナールが手稲山へ向かって延びます。水面、並木、山並みが一つの眺めに重なり、その両側にはまとまった森が広がります。"
+      },
+      "en": {
+        "name": "Maeda Forest Park",
+        "type": "Forest park",
+        "subtitle": "A long canal framed by Mount Teine",
+        "story": "The park’s central canal runs toward Mount Teine. Its water, rows of trees and distant mountain form a single long view, with spacious wooded areas to either side."
+      },
+      "thumbnail": "teinemaeda-thumb.webp",
+      "photos": [
+        "teinemaeda"
+      ]
+    },
+    {
+      "id": "teine",
+      "area": "teine",
+      "coordinates": [
+        141.199,
+        43.0773
+      ],
+      "source": "https://sapporo-teine.com/",
+      "zh-Hant": {
+        "name": "札幌手稻滑雪場",
+        "type": "山岳景觀",
+        "subtitle": "冬季奧運場地與山坡視野",
+        "story": "手稻山的滑雪區曾承辦 1972 年札幌冬季奧運的部分賽事。順著山坡向外望，從山林逐漸過渡到札幌平原。"
+      },
+      "ja": {
+        "name": "サッポロテイネ",
+        "type": "山岳景観",
+        "subtitle": "冬季五輪会場と山の眺め",
+        "story": "手稲山のスキーエリアは1972年札幌冬季オリンピックの競技会場の一つでした。斜面の先には山林から札幌の平野へと続く景色が広がります。"
+      },
+      "en": {
+        "name": "Sapporo Teine",
+        "type": "Mountain scenery",
+        "subtitle": "Olympic slopes above the plain",
+        "story": "The ski area on Mount Teine hosted events during the 1972 Sapporo Winter Olympics. Looking out from the mountainside, the wooded slopes give way to the Sapporo plain."
+      },
+      "thumbnail": "teine-thumb.webp",
+      "photos": [
+        "teine"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<!-- 以札幌電視塔為意象的導覽圖示。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="#b7e1a3"/>
+  <path d="M24 7v8m-6 6 6-6 6 6v6H18v-6Zm2 6-6 14m14-14 6 14m-16-7h12m-19 7h26" fill="none" stroke="#162b22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
